@@ -1,13 +1,7 @@
 ---
 title: Architecture
 description: How the RFM notebook is organized, from raw data through cleaning, scoring, segmentation, and optional clustering.
-group: data-ml
-status: active
-stack:
-  - Python
-  - pandas
-  - scikit-learn
-repo: https://github.com/wh1skeyy/RFM-Analysis-ORTD
+order: 3
 ---
 
 # Architecture

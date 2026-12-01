@@ -1,13 +1,7 @@
 ---
 title: Troubleshooting
 description: Common setup, data, and runtime issues when running the RFM analysis notebook.
-group: data-ml
-status: active
-stack:
-  - Python
-  - Jupyter
-  - pandas
-repo: https://github.com/wh1skeyy/RFM-Analysis-ORTD
+order: 4
 ---
 
 # Troubleshooting

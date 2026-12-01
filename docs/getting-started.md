@@ -1,12 +1,7 @@
 ---
 title: Getting Started
 description: Set up Python dependencies and place the dataset required by the RFM analysis notebook.
-group: data-ml
-status: active
-stack:
-  - Python
-  - Jupyter
-repo: https://github.com/wh1skeyy/RFM-Analysis-ORTD
+order: 1
 ---
 
 # Getting started

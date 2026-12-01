@@ -1,13 +1,7 @@
 ---
 title: Usage
 description: Run the RFM notebook, interpret its segments, and optionally run the basket-analysis section.
-group: data-ml
-status: active
-stack:
-  - Python
-  - Jupyter
-  - pandas
-repo: https://github.com/wh1skeyy/RFM-Analysis-ORTD
+order: 2
 ---
 
 # Usage
