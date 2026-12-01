@@ -1,7 +1,7 @@
 ---
 title: Getting Started
 description: Set up Python dependencies and place the dataset required by the RFM analysis notebook.
-order: 1
+order: 2
 ---
 
 # Getting started

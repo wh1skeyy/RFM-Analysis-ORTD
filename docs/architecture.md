@@ -1,7 +1,7 @@
 ---
 title: Architecture
 description: How the RFM notebook is organized, from raw data through cleaning, scoring, segmentation, and optional clustering.
-order: 3
+order: 4
 ---
 
 # Architecture

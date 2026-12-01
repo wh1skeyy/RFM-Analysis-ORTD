@@ -32,6 +32,8 @@ optional ML packages and downloads a model on first run. You can skip it.
 
 ## Docs
 
+- [RFM analysis report](docs/rfm-report.md) — the written findings: methodology, every
+  customer segment with its numbers, cross-sell patterns and recommendations.
 - [Getting started](docs/getting-started.md) — dependencies and dataset setup.
 - [Usage](docs/usage.md) — running the notebook and reading the segments.
 - [Architecture](docs/architecture.md) — how the notebook is laid out and the data flow.

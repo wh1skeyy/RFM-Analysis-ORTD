@@ -1,7 +1,7 @@
 ---
 title: Usage
 description: Run the RFM notebook, interpret its segments, and optionally run the basket-analysis section.
-order: 2
+order: 3
 ---
 
 # Usage
