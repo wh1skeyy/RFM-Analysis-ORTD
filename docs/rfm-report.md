@@ -17,7 +17,7 @@ Online Retail Transactions Dataset.
 This report presents an RFM (Recency, Frequency, Monetary) analysis of customer behavior in an online retail dataset. The analysis segments customers into distinct groups based on their purchasing patterns, enabling targeted marketing strategies and customer relationship management.
 
 **Key Highlights:**
-- **Total Transactions:** 541,909 records (after data cleaning)
+- **Total Transactions:** 534,131 records (after data cleaning)
 - **Customer Segments Identified:** Loyal Customers, Potential Loyal Customers, Cost-Conscious Customers, One-Time Purchasers, High-Value Customers, and Inactive Customers
 - **Top Customer Segment:** Loyal customers with high frequency, monetary value, and recent purchases
 - **Average Purchase Interval:** Loyal customers purchase approximately every 1.5 days
@@ -30,7 +30,7 @@ This report presents an RFM (Recency, Frequency, Monetary) analysis of customer 
 
 The analysis began with data cleaning:
 - **Initial Dataset:** 541,909 rows with 8 columns
-- **Missing Values:** Removed rows with missing descriptions (typically had zero unit price)
+- **Missing Values:** Removed 1,454 rows with missing descriptions (typically had zero unit price)
 - **Duplicates:** Removed 5,268 duplicate rows
 - **Data Quality:** Excluded transactions with zero unit price and bad debt invoices (starting with 'A')
 - **Customer ID Handling:** Missing CustomerIDs were temporarily assigned InvoiceNo values
