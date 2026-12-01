@@ -1,0 +1,27 @@
+﻿# .gitignore for RFM-Analysis-ORTD
+# Local audit artifact (protocol: never commit)
+AUDIT.md
+
+# Raw data / generated artifacts
+Online Retail Dataset.xlsx
+clustered_products.xlsx
+*.xlsx
+!docs/**/*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Scratch
+*.tmp
